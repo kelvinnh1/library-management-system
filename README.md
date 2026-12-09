@@ -73,4 +73,4 @@ The DAO (Data Access Object) layer keeps all SQL out of the menu code, so the UI
 
 ## Team
 
-Built by Group 15 in SER 322. My part: [fill in what you built, for example the DAO classes, the schema or the overdue query].
+Built by a 3-person team (Group 15) in SER 322. We designed the database together, from the requirements and ER model through the relational schema, and then built the Java app on top of it.
